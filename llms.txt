@@ -30,3 +30,6 @@
 - DD-USCA-GOVCONTRACTS-149 (48 cabinets): https://determinationdata.com/checkout/mor?sku=DD-USCA-GOVCONTRACTS-149&gate=certificate&src=mall_ma_maritime_distressed_intel
 - DD-GLOBAL-REGISTRYFILING-149 (48 cabinets): https://determinationdata.com/checkout/mor?sku=DD-GLOBAL-REGISTRYFILING-149&gate=certificate&src=mall_ma_maritime_distressed_intel
 - DD-GB-REGISTRYFILING-LIMITED-149 (48 cabinets): https://determinationdata.com/checkout/mor?sku=DD-GB-REGISTRYFILING-LIMITED-149&gate=certificate&src=mall_ma_maritime_distressed_intel
+
+## Dual-Gear Increment 2027-01-01
+- DD-GB-MARITIMEPORT-E2P-149 (455 entities, op E_MINUS_P_NEGATIVE_SPACE): https://determinationdata.com/checkout/mor?sku=DD-GB-MARITIMEPORT-E2P-149&gate=certificate&src=mall_ma_maritime_distressed_intel
