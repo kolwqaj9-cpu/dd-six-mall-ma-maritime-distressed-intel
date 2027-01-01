@@ -1,0 +1,32 @@
+# M&A & Maritime Distressed Intelligence Mall - Determination Data Six-Factor Malls
+
+> Maritime port, rail, telecom and distressed-entity ledgers for merger, acquisition and special-situation diligence.
+
+- Cabinets: 1110
+- Mapped SKUs: 21
+- Built: 2027-01-01T11:35:19Z
+- Catalog JSON: https://determinationdata.com/six-malls/ma_maritime_distressed_intel/catalog.json
+- Sitemap: https://determinationdata.com/six-malls/ma_maritime_distressed_intel/sitemap.xml
+
+## SKUs
+- DD-GLOBAL-MARITIMEPORT-MMSI-149 (56 cabinets): https://determinationdata.com/checkout/mor?sku=DD-GLOBAL-MARITIMEPORT-MMSI-149&gate=certificate&src=mall_ma_maritime_distressed_intel
+- DD-USFED-MARITIMEPORT-149 (56 cabinets): https://determinationdata.com/checkout/mor?sku=DD-USFED-MARITIMEPORT-149&gate=certificate&src=mall_ma_maritime_distressed_intel
+- DD-GLOBAL-ENERGYGRIDCAPA-149 (56 cabinets): https://determinationdata.com/checkout/mor?sku=DD-GLOBAL-ENERGYGRIDCAPA-149&gate=certificate&src=mall_ma_maritime_distressed_intel
+- DD-USFED-CONSTRUCTIONOS-149 (56 cabinets): https://determinationdata.com/checkout/mor?sku=DD-USFED-CONSTRUCTIONOS-149&gate=certificate&src=mall_ma_maritime_distressed_intel
+- DD-USFED-OILGASMIDSTREA-EPAFRS-149 (56 cabinets): https://determinationdata.com/checkout/mor?sku=DD-USFED-OILGASMIDSTREA-EPAFRS-149&gate=certificate&src=mall_ma_maritime_distressed_intel
+- DD-USFED-ENERGYGRIDCAPA-149 (56 cabinets): https://determinationdata.com/checkout/mor?sku=DD-USFED-ENERGYGRIDCAPA-149&gate=certificate&src=mall_ma_maritime_distressed_intel
+- DD-EU-OILGASMIDSTREA-SIRET-149 (56 cabinets): https://determinationdata.com/checkout/mor?sku=DD-EU-OILGASMIDSTREA-SIRET-149&gate=certificate&src=mall_ma_maritime_distressed_intel
+- DD-GB-WASTEPERMITENF-149 (56 cabinets): https://determinationdata.com/checkout/mor?sku=DD-GB-WASTEPERMITENF-149&gate=certificate&src=mall_ma_maritime_distressed_intel
+- DD-EU-WASTEPERMITENF-149 (56 cabinets): https://determinationdata.com/checkout/mor?sku=DD-EU-WASTEPERMITENF-149&gate=certificate&src=mall_ma_maritime_distressed_intel
+- DD-CA-LICENSEREGISTR-149 (56 cabinets): https://determinationdata.com/checkout/mor?sku=DD-CA-LICENSEREGISTR-149&gate=certificate&src=mall_ma_maritime_distressed_intel
+- DD-GB-LICENSEREGISTR-149 (56 cabinets): https://determinationdata.com/checkout/mor?sku=DD-GB-LICENSEREGISTR-149&gate=certificate&src=mall_ma_maritime_distressed_intel
+- DD-EU-CHEMICALSSEVES-149 (56 cabinets): https://determinationdata.com/checkout/mor?sku=DD-EU-CHEMICALSSEVES-149&gate=certificate&src=mall_ma_maritime_distressed_intel
+- DD-USCA-CHEMICALSSEVES-149 (54 cabinets): https://determinationdata.com/checkout/mor?sku=DD-USCA-CHEMICALSSEVES-149&gate=certificate&src=mall_ma_maritime_distressed_intel
+- DD-USFED-TAXLIENJUDICIA-149 (48 cabinets): https://determinationdata.com/checkout/mor?sku=DD-USFED-TAXLIENJUDICIA-149&gate=certificate&src=mall_ma_maritime_distressed_intel
+- DD-EU-TAXLIENJUDICIA-149 (48 cabinets): https://determinationdata.com/checkout/mor?sku=DD-EU-TAXLIENJUDICIA-149&gate=certificate&src=mall_ma_maritime_distressed_intel
+- DD-GB-GOVCONTRACTS-CRN-149 (48 cabinets): https://determinationdata.com/checkout/mor?sku=DD-GB-GOVCONTRACTS-CRN-149&gate=certificate&src=mall_ma_maritime_distressed_intel
+- DD-GLOBAL-TAXLIENJUDICIA-149 (48 cabinets): https://determinationdata.com/checkout/mor?sku=DD-GLOBAL-TAXLIENJUDICIA-149&gate=certificate&src=mall_ma_maritime_distressed_intel
+- DD-GLOBAL-GOVCONTRACTS-149 (48 cabinets): https://determinationdata.com/checkout/mor?sku=DD-GLOBAL-GOVCONTRACTS-149&gate=certificate&src=mall_ma_maritime_distressed_intel
+- DD-USCA-GOVCONTRACTS-149 (48 cabinets): https://determinationdata.com/checkout/mor?sku=DD-USCA-GOVCONTRACTS-149&gate=certificate&src=mall_ma_maritime_distressed_intel
+- DD-GLOBAL-REGISTRYFILING-149 (48 cabinets): https://determinationdata.com/checkout/mor?sku=DD-GLOBAL-REGISTRYFILING-149&gate=certificate&src=mall_ma_maritime_distressed_intel
+- DD-GB-REGISTRYFILING-LIMITED-149 (48 cabinets): https://determinationdata.com/checkout/mor?sku=DD-GB-REGISTRYFILING-LIMITED-149&gate=certificate&src=mall_ma_maritime_distressed_intel
